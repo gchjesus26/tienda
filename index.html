@@ -1,0 +1,1590 @@
+<html lang="es"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Luna Mística - Estilo y Tendencia</title>
+    <style>
+        :root {
+                        --primary: #ff80ff;
+                        --accent: #d81b60;
+                        --secondary: #4dd0e1;
+                        --light: #f8f9fa;
+                        --gray: #6c757d;
+                        --transition: all 0.3s ease;
+                        --shadow: 0 5px 15px rgba(0,0,0,0.08);
+                    }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #fff;
+            color: var(--primary);
+            line-height: 1.6;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* ===== TOP BAR ===== */
+        .top-bar {
+            background: var(--primary);
+            color: #fff;
+            text-align: center;
+            padding: 8px 15px;
+            font-size: clamp(0.7rem, 2.5vw, 0.85rem);
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5%;
+            background: #fff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .logo {
+            font-size: clamp(1.2rem, 4vw, 1.8rem);
+            font-weight: 800;
+            letter-spacing: 1px;
+            color: var(--accent);
+            cursor: pointer;
+            white-space: nowrap;
+        }
+
+        /* ===== MENÚ HAMBURGUESA (Móvil) ===== */
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.8rem;
+            cursor: pointer;
+            color: var(--primary);
+            padding: 5px 10px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 15px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 600;
+            font-size: clamp(0.8rem, 1.5vw, 0.95rem);
+            transition: var(--transition);
+            cursor: pointer;
+            padding: 8px 12px;
+            border-radius: 8px;
+            white-space: nowrap;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--accent);
+            background: rgba(216, 27, 96, 0.08);
+        }
+
+        .cart-btn {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: clamp(0.8rem, 1.5vw, 0.95rem);
+            white-space: nowrap;
+        }
+
+        .cart-btn:hover {
+            background: var(--accent);
+            transform: scale(1.02);
+        }
+
+        .cart-badge {
+            background: var(--accent);
+            color: #fff;
+            border-radius: 50%;
+            padding: 2px 8px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            min-width: 20px;
+            text-align: center;
+        }
+
+        /* ===== VISTAS ===== */
+        .view-section {
+            display: none;
+            animation: fadeIn 0.4s ease;
+        }
+
+        .view-section.active-view {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px 5%;
+            background: linear-gradient(135deg, #fdfbfb 0%, #f3e5f5 100%);
+            min-height: 60vh;
+            gap: 40px;
+        }
+
+        .hero-content {
+            flex: 1;
+            max-width: 600px;
+        }
+
+        .hero-content h1 {
+            font-size: clamp(2rem, 6vw, 3.5rem);
+            line-height: 1.2;
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+
+        .hero-content p {
+            font-size: clamp(0.95rem, 2vw, 1.1rem);
+            color: var(--gray);
+            margin-bottom: 30px;
+        }
+
+        .btn-main {
+            display: inline-block;
+            background: var(--accent);
+            color: #fff;
+            padding: 15px 35px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 700;
+            box-shadow: 0 4px 15px rgba(216, 27, 96, 0.4);
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+            font-size: clamp(0.9rem, 1.5vw, 1rem);
+        }
+
+        .btn-main:hover {
+            transform: translateY(-3px);
+            background: #ad1457;
+            box-shadow: 0 6px 25px rgba(216, 27, 96, 0.5);
+        }
+
+        .btn-main:active {
+            transform: scale(0.98);
+        }
+
+        .hero-image {
+            flex: 1;
+            height: 350px;
+            border-radius: 15px;
+            background-image: url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80');
+            background-size: cover;
+            background-position: center;
+            min-height: 250px;
+        }
+
+        /* ===== PROMO BANNER ===== */
+        .promo-banner {
+            background: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            margin: 30px 0;
+        }
+
+        .promo-banner h2 {
+            font-size: clamp(1.8rem, 5vw, 2.8rem);
+            margin-bottom: 10px;
+            color: var(--secondary);
+        }
+
+        .promo-banner p {
+            font-size: clamp(1rem, 2vw, 1.2rem);
+            opacity: 0.9;
+        }
+
+        .countdown {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 25px;
+            flex-wrap: wrap;
+        }
+
+        .time-box {
+            background: rgba(255,255,255,0.12);
+            padding: 12px 25px;
+            border-radius: 10px;
+            font-size: clamp(1.2rem, 3vw, 1.8rem);
+            font-weight: bold;
+            backdrop-filter: blur(5px);
+            min-width: 70px;
+        }
+
+        /* ===== CATÁLOGO ===== */
+        .catalog {
+            padding: 50px 5%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: clamp(1.8rem, 5vw, 2.8rem);
+            margin-bottom: 40px;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .grid-products {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .product-card {
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: 1px solid #f0f0f0;
+            cursor: pointer;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+        }
+
+        .product-card:active {
+            transform: scale(0.98);
+        }
+
+        .product-img {
+            height: 280px;
+            background-size: cover;
+            background-position: center;
+            transition: var(--transition);
+        }
+
+        .product-card:hover .product-img {
+            transform: scale(1.03);
+        }
+
+        .product-info {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .product-info h3 {
+            font-size: clamp(1rem, 1.5vw, 1.2rem);
+            margin-bottom: 8px;
+        }
+
+        .price {
+            font-size: clamp(1rem, 1.5vw, 1.2rem);
+            font-weight: 700;
+            color: var(--accent);
+            margin-bottom: 15px;
+        }
+
+        .price .old-price {
+            text-decoration: line-through;
+            color: #999;
+            font-weight: 400;
+            margin-right: 10px;
+            font-size: 0.85em;
+        }
+
+        .btn-buy {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            width: 100%;
+            font-weight: 600;
+            transition: var(--transition);
+            font-size: clamp(0.85rem, 1.2vw, 1rem);
+        }
+
+        .btn-buy:hover {
+            background: var(--accent);
+            transform: scale(1.02);
+        }
+
+        .btn-buy:active {
+            transform: scale(0.96);
+        }
+
+        /* ===== NOTIFICACIÓN FLOTANTE ===== */
+        .toast {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--primary);
+            color: white;
+            padding: 16px 28px;
+            border-radius: 12px;
+            z-index: 9999;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+            animation: slideUp 0.4s ease;
+            font-weight: 600;
+            max-width: 90%;
+            border-left: 4px solid var(--secondary);
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .toast.hide {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.3s ease;
+        }
+
+        /* ===== MODAL CARRITO ===== */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            z-index: 2000;
+            justify-content: flex-end;
+            backdrop-filter: blur(3px);
+        }
+
+        .modal-cart {
+            background: white;
+            width: 100%;
+            max-width: 420px;
+            height: 100%;
+            padding: 25px 20px;
+            display: flex;
+            flex-direction: column;
+            box-shadow: -5px 0 25px rgba(0,0,0,0.15);
+            animation: slideIn 0.3s ease;
+        }
+
+        @keyframes slideIn {
+            from { transform: translateX(100%); }
+            to { transform: translateX(0); }
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+
+        .modal-header h2 {
+            font-size: clamp(1.2rem, 3vw, 1.6rem);
+        }
+
+        .close-btn {
+            background: none;
+            border: none;
+            font-size: 2rem;
+            cursor: pointer;
+            color: var(--gray);
+            padding: 0 10px;
+            transition: var(--transition);
+        }
+
+        .close-btn:hover {
+            color: var(--accent);
+            transform: rotate(90deg);
+        }
+
+        .cart-items {
+            flex: 1;
+            overflow-y: auto;
+            margin-bottom: 15px;
+            padding-right: 5px;
+        }
+
+        .cart-items::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        .cart-items::-webkit-scrollbar-thumb {
+            background: var(--accent);
+            border-radius: 10px;
+        }
+
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px solid #f1f1f1;
+            gap: 10px;
+        }
+
+        .cart-item-info {
+            flex: 1;
+        }
+
+        .cart-item-info h4 {
+            font-size: clamp(0.85rem, 1.5vw, 1rem);
+            margin-bottom: 4px;
+        }
+
+        .cart-item-info p {
+            color: var(--accent);
+            font-weight: bold;
+            font-size: clamp(0.8rem, 1.2vw, 0.9rem);
+        }
+
+        .cart-item-info .item-subtotal {
+            color: var(--gray);
+            font-size: 0.8rem;
+            font-weight: 400;
+        }
+
+        .btn-remove {
+            background: none;
+            border: none;
+            color: #e74c3c;
+            cursor: pointer;
+            font-size: 1.2rem;
+            padding: 5px 10px;
+            transition: var(--transition);
+            border-radius: 50%;
+        }
+
+        .btn-remove:hover {
+            background: rgba(231, 76, 60, 0.1);
+            transform: scale(1.1);
+        }
+
+        .cart-empty {
+            text-align: center;
+            margin-top: 60px;
+            color: var(--gray);
+        }
+
+        .cart-empty p {
+            font-size: 1.1rem;
+        }
+
+        .cart-empty .empty-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .cart-total {
+            font-size: clamp(1.1rem, 2vw, 1.3rem);
+            font-weight: bold;
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 0;
+            border-top: 2px solid #f0f0f0;
+        }
+
+        .btn-checkout {
+            background: #25d366;
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 10px;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+            text-align: center;
+            font-size: clamp(0.95rem, 1.5vw, 1.05rem);
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .btn-checkout:hover {
+            background: #1ebe5d;
+            transform: scale(1.02);
+        }
+
+        .btn-checkout:active {
+            transform: scale(0.98);
+        }
+
+        /* ===== NEWSLETTER ===== */
+        .newsletter {
+            background: var(--light);
+            padding: 60px 5%;
+            text-align: center;
+        }
+
+        .newsletter h2 {
+            font-size: clamp(1.6rem, 4vw, 2.2rem);
+            margin-bottom: 15px;
+        }
+
+        .newsletter p {
+            color: var(--gray);
+            margin-bottom: 25px;
+            font-size: clamp(0.95rem, 1.5vw, 1.05rem);
+        }
+
+        .newsletter-form {
+            display: flex;
+            max-width: 500px;
+            width: 100%;
+            margin: 0 auto;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 15px 20px;
+            border: 2px solid #ddd;
+            border-radius: 30px;
+            outline: none;
+            font-size: clamp(0.9rem, 1.2vw, 1rem);
+            min-width: 180px;
+            transition: var(--transition);
+        }
+
+        .newsletter-form input:focus {
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(216, 27, 96, 0.1);
+        }
+
+        .newsletter-form button {
+            background: var(--accent);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: 700;
+            transition: var(--transition);
+            font-size: clamp(0.9rem, 1.2vw, 1rem);
+            white-space: nowrap;
+        }
+
+        .newsletter-form button:hover {
+            background: #ad1457;
+            transform: scale(1.02);
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: var(--primary);
+            color: #fff;
+            text-align: center;
+            padding: 30px 20px;
+            font-size: clamp(0.8rem, 1.2vw, 0.9rem);
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 992px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding: 40px 5%;
+            }
+            .hero-content {
+                max-width: 100%;
+            }
+            .hero-image {
+                width: 100%;
+                height: 280px;
+            }
+            .grid-products {
+                grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            }
+        }
+
+        @media (max-width: 768px) {
+            .menu-toggle {
+                display: block;
+                order: 1;
+            }
+
+            .logo {
+                order: 0;
+            }
+
+            .cart-btn {
+                order: 2;
+                padding: 8px 14px;
+                font-size: 0.8rem;
+            }
+
+            .nav-links {
+                display: none;
+                width: 100%;
+                flex-direction: column;
+                align-items: center;
+                gap: 5px;
+                padding: 15px 0;
+                order: 3;
+                border-top: 1px solid #eee;
+                margin-top: 10px;
+            }
+
+            .nav-links.open {
+                display: flex;
+            }
+
+            .nav-links a {
+                width: 100%;
+                text-align: center;
+                padding: 10px;
+                font-size: 1rem;
+            }
+
+            .hero-image {
+                height: 220px;
+            }
+
+            .grid-products {
+                grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+                gap: 15px;
+            }
+
+            .product-img {
+                height: 200px;
+            }
+
+            .modal-cart {
+                max-width: 100%;
+                padding: 20px 15px;
+            }
+
+            .countdown {
+                gap: 10px;
+            }
+
+            .time-box {
+                padding: 8px 16px;
+                font-size: 1rem;
+                min-width: 55px;
+            }
+
+            .newsletter-form {
+                flex-direction: column;
+            }
+
+            .newsletter-form input {
+                border-radius: 30px;
+            }
+
+            .newsletter-form button {
+                border-radius: 30px;
+                padding: 15px;
+            }
+
+            .cart-btn span {
+                display: none;
+            }
+
+            .cart-btn .cart-badge {
+                display: inline-block;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 10px 4%;
+            }
+
+            .hero {
+                padding: 30px 4%;
+                min-height: 40vh;
+            }
+
+            .hero-image {
+                height: 180px;
+            }
+
+            .grid-products {
+                grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+                gap: 12px;
+            }
+
+            .product-img {
+                height: 160px;
+            }
+
+            .product-info {
+                padding: 12px;
+            }
+
+            .product-info h3 {
+                font-size: 0.85rem;
+            }
+
+            .btn-buy {
+                padding: 10px;
+                font-size: 0.8rem;
+            }
+
+            .toast {
+                bottom: 15px;
+                right: 15px;
+                left: 15px;
+                padding: 14px 20px;
+                font-size: 0.9rem;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body style="font-family: &quot;Segoe UI&quot;, Tahoma, Geneva, Verdana, sans-serif;">
+
+    <!-- ===== TOP BAR ===== -->
+    <div class="top-bar">✨ T u   E s e n c i a    T U   P R O P I A      L U Z✨</div>
+
+    <!-- ===== HEADER ===== -->
+    <header>
+        <div class="logo" onclick="cambiarVista('inicio')">🌙 LUNA MÍSTICA</div>
+
+        <button class="menu-toggle" onclick="toggleMenu()" aria-label="Menú">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a onclick="cambiarVista('inicio')" class="" id="nav-inicio">Inicio</a></li>
+            <li><a onclick="cambiarVista('ellos')" id="nav-ellos">Ellos</a></li>
+            <li><a onclick="cambiarVista('catalogo')" id="nav-catalogo">Nuevos</a></li>
+            <li><a onclick="cambiarVista('calzado')" id="nav-calzado">Calzado</a></li>
+            <li><a onclick="cambiarVista('accesorios')" id="nav-accesorios">Accesorios</a></li>
+            <li><a onclick="cambiarVista('maquillaje')" id="nav-maquillaje">💄 Maquillaje &amp; Belleza</a></li>
+            <li><a onclick="cambiarVista('suplementos')" id="nav-suplementos">Suplementos</a></li>
+            <li><a onclick="cambiarVista('ofertas')" id="nav-ofertas" class="active">🔥 Ofertas</a></li>
+            <li><a onclick="cambiarVista('contacto')" id="nav-contacto">Contacto</a></li>
+        </ul>
+
+        <button class="cart-btn" onclick="abrirCarrito()">
+            🛒 <span>Carrito</span>
+            <span class="cart-badge" id="cart-count">0</span>
+        </button>
+    </header>
+
+    <!-- ===== MODAL CARRITO ===== -->
+    <div class="modal-overlay" id="cartModal" onclick="cerrarCarritoExterno(event)">
+        <div class="modal-cart" onclick="event.stopPropagation()">
+            <div class="modal-header">
+                <h2>🛒 Mi Carrito</h2>
+                <button class="close-btn" onclick="cerrarCarrito()">✕</button>
+            </div>
+            <div class="cart-items" id="cartItemsContainer">
+                <div class="cart-empty">
+                    <span class="empty-icon">🛍️</span>
+                    <p>Tu carrito está vacío</p>
+                    <p style="font-size: 0.9rem; color: #aaa;">Explora nuestra colección</p>
+                </div>
+            </div>
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotalPrice">$0.00 MXN</span>
+            </div>
+            <button class="btn-checkout" onclick="finalizarCompra()">
+                💬 Finalizar por WhatsApp
+            </button>
+        </div>
+    </div>
+
+    <!-- ===== VISTA: INICIO ===== -->
+    <div id="vista-inicio" class="view-section">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Encuentra tu magia ✨ y estilo esta temporada</h1>
+                <p>Descubre colecciones inspiradas en la energía estelar, diseñadas para destacar tu personalidad con la máxima comodidad.</p>
+                <button onclick="cambiarVista('catalogo')" class="btn-main">Ver Colección</button>
+            </div>
+            <div class="hero-image"></div>
+        </section>
+    </div>
+
+    <!-- ===== VISTA: ELLOS ===== -->
+    <div id="vista-ellos" class="view-section">
+        <section class="catalog">
+            <h2 class="section-title">Ellos</h2>
+            <div class="grid-products"></div>
+        </section>
+    </div>
+
+    <!-- ===== VISTA: OFERTAS ===== -->
+    <div id="vista-ofertas" class="view-section active-view">
+        <section class="promo-banner" style="margin-top:0;">
+            <h2>🔥 VENTA FLASH DE FIN DE SEMANA</h2>
+            <p>Hasta un 50% de descuento en piezas seleccionadas de temporada.</p>
+            <div class="countdown" id="countdownTimer">
+                <div class="time-box" id="hours">12h</div>
+                <div class="time-box" id="minutes">45m</div>
+                <div class="time-box" id="seconds">30s</div>
+            </div>
+        </section>
+
+        <section class="catalog" style="padding-top:10px;">
+            <h2 class="section-title">Ofertas</h2>
+            <div class="grid-products"><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Nuevo Producto</h3>
+                        <div class="price"><span class="old-price">$389 MXN</span> $299 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 299)">Añadir al Carrito</button>
+                    </div>
+                </div><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Nuevo Producto</h3>
+                        <div class="price"><span class="old-price">$389 MXN</span> $299 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 299)">Añadir al Carrito</button>
+                    </div>
+                </div></div>
+        </section>
+    </div>
+
+    <!-- ===== VISTA: NUEVOS INGRESOS ===== -->
+    <div id="vista-catalogo" class="view-section">
+        <section class="catalog">
+            <h2 class="section-title">Nuevos</h2>
+            <div class="grid-products"><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Botines Estelar Flash</h3>
+                        <div class="price"><span class="old-price">$4 MXN</span> $2.856 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 2.85587882968299)">Añadir al Carrito</button>
+                    </div>
+                </div><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Kit Labios Místicos</h3>
+                        <div class="price"><span class="old-price">$1 MXN</span> $1.097 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 1.0969612538165439)">Añadir al Carrito</button>
+                    </div>
+                </div><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Pulsera de Cuero Mística</h3>
+                        <div class="price"><span class="old-price">$13 MXN</span> $9.892 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 9.892000109232612)">Añadir al Carrito</button>
+                    </div>
+                </div><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1535632787350-3e68b7d8b7b7?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Gorra Luna Estelar</h3>
+                        <div class="price"><span class="old-price">$11 MXN</span> $8.353 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 8.352983525373425)">Añadir al Carrito</button>
+                    </div>
+                </div><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Camiseta Básica Premium</h3>
+                        <div class="price"><span class="old-price">$454 MXN</span> $349 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 349)">Añadir al Carrito</button>
+                    </div>
+                </div><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1542272604-787c96355353?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Jeans Slim Fit Clásicos</h3>
+                        <div class="price"><span class="old-price">$1039 MXN</span> $799 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 799)">Añadir al Carrito</button>
+                    </div>
+                </div><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Chamarra de Piel Biker</h3>
+                        <div class="price"><span class="old-price">$1949 MXN</span> $1,499 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 1499)">Añadir al Carrito</button>
+                    </div>
+                </div><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1576995853123-5a10305d93c0?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Vestido Casual Floral</h3>
+                        <div class="price"><span class="old-price">$845 MXN</span> $650 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 650)">Añadir al Carrito</button>
+                    </div>
+                </div><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Nuevo Producto</h3>
+                        <div class="price"><span class="old-price">$38 MXN</span> $29 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 29)">Añadir al Carrito</button>
+                    </div>
+                </div></div>
+        </section>
+    </div>
+
+    <!-- ===== VISTA: CALZADO ===== -->
+    <div id="vista-calzado" class="view-section">
+        <section class="catalog">
+            <h2 class="section-title">Calzado</h2>
+            <div class="grid-products"><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Tenis Urbanos Deportivos</h3>
+                        <div class="price"><span class="old-price">$1559 MXN</span> $1,199 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 1199)">Añadir al Carrito</button>
+                    </div>
+                </div><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1535043934128-cf0b28d52f95?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Zapatillas Elegantes Tacón</h3>
+                        <div class="price"><span class="old-price">$1299 MXN</span> $999 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 999)">Añadir al Carrito</button>
+                    </div>
+                </div><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Botas Altas de Cuero</h3>
+                        <div class="price"><span class="old-price">$2469 MXN</span> $1,899 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 1899)">Añadir al Carrito</button>
+                    </div>
+                </div><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Zapatos Deportivos Ligeros</h3>
+                        <div class="price"><span class="old-price">$1169 MXN</span> $899 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 899)">Añadir al Carrito</button>
+                    </div>
+                </div></div>
+        </section>
+    </div>
+
+    <!-- ===== VISTA: ACCESORIOS ===== -->
+    <div id="vista-accesorios" class="view-section">
+        <section class="catalog">
+            <h2 class="section-title">Accesorios</h2>
+            <div class="grid-products"><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Reloj Minimalista Dorado</h3>
+                        <div class="price"><span class="old-price">$1625 MXN</span> $1,250 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 1250)">Añadir al Carrito</button>
+                    </div>
+                </div><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Bolso de Mano Elegante</h3>
+                        <div class="price"><span class="old-price">$1105 MXN</span> $850 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 850)">Añadir al Carrito</button>
+                    </div>
+                </div><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Gafas de Sol Vintage</h3>
+                        <div class="price"><span class="old-price">$845 MXN</span> $650 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 650)">Añadir al Carrito</button>
+                    </div>
+                </div><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Cinturón de Piel Clásico</h3>
+                        <div class="price"><span class="old-price">$455 MXN</span> $350 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 350)">Añadir al Carrito</button>
+                    </div>
+                </div></div>
+        </section>
+    </div>
+
+    <!-- ===== VISTA: MAQUILLAJE ===== -->
+    <div id="vista-maquillaje" class="view-section">
+        <section class="catalog">
+            <h2 class="section-title">💄 Maquillaje &amp; Belleza</h2>
+            <div class="grid-products"><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Paleta de Sombras Estelar</h3>
+                        <div class="price"><span class="old-price">$649 MXN</span> $499 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 499)">Añadir al Carrito</button>
+                    </div>
+                </div><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Labial Mate Larga Duración</h3>
+                        <div class="price"><span class="old-price">$286 MXN</span> $220 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 220)">Añadir al Carrito</button>
+                    </div>
+                </div><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1564201046304-2dc7af1676d6?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Base de Maquillaje Líquida</h3>
+                        <div class="price"><span class="old-price">$494 MXN</span> $380 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 380)">Añadir al Carrito</button>
+                    </div>
+                </div><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1522338242992-e1a54906a8da?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Set de Brochas Profesional</h3>
+                        <div class="price"><span class="old-price">$779 MXN</span> $599 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 599)">Añadir al Carrito</button>
+                    </div>
+                </div><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Nuevo Artículo</h3>
+                        <div class="price"><span class="old-price">$12 MXN</span> $9 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 9)">Añadir al Carrito</button>
+                    </div>
+                </div></div>
+        </section>
+    </div>
+
+    <!-- ===== VISTA: SUPLEMENTOS ===== -->
+    <div id="vista-suplementos" class="view-section">
+        <section class="catalog">
+            <h2 class="section-title">Suplementos</h2>
+            <div class="grid-products"><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1584017911766-d451b3d0e843?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Proteína Botánica Esencial</h3>
+                        <div class="price"><span class="old-price">$1039 MXN</span> $799 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 799)">Añadir al Carrito</button>
+                    </div>
+                </div><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1550572017-edd951b55104?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Multivitamínico Vitality</h3>
+                        <div class="price"><span class="old-price">$585 MXN</span> $450 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 450)">Añadir al Carrito</button>
+                    </div>
+                </div><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Omega 3 Natural</h3>
+                        <div class="price"><span class="old-price">$416 MXN</span> $320 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 320)">Añadir al Carrito</button>
+                    </div>
+                </div><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Colágeno Hidrolizado</h3>
+                        <div class="price"><span class="old-price">$715 MXN</span> $550 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 550)">Añadir al Carrito</button>
+                    </div>
+                </div><div class="product-card">
+                    <div class="product-img" style="background-image: url(&quot;https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&amp;fit=crop&amp;w=500&amp;q=80&quot;); background-size: cover; background-position: center center;"></div>
+                    <div class="product-info">
+                        <h3>Nuevo Producto</h3>
+                        <div class="price"><span class="old-price">$12 MXN</span> $9 MXN</div>
+                        <button class="btn-buy" onclick="agregarAlCarro('Botines Estelar Flash', 9)">Añadir al Carrito</button>
+                    </div>
+                </div></div>
+        </section>
+    </div>
+
+    <!-- ===== VISTA: CONTACTO ===== -->
+    <div id="vista-contacto" class="view-section">
+        <section class="newsletter">
+            <h2>🎁 ¡Obtén un 15% de descuento!</h2>
+            <p>Suscríbete con tu correo para recibir cupones exclusivos y enterarte antes que nadie.</p>
+            <div class="newsletter-form">
+                <input type="email" placeholder="Ingresa tu correo electrónico..." id="emailInput">
+                <button onclick="suscribir()">¡Quiero mi descuento!</button>
+            </div>
+        </section>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>© 2026 🌙 LUNA MÍSTICA · Todos los derechos reservados · 🌙 Hecho con magia</p>
+    </footer>
+
+    <!-- ===== SCRIPTS ===== -->
+    <script>
+        // ============================================================
+        // 1. CARRITO DE COMPRAS (con persistencia en localStorage)
+        // ============================================================
+        let carrito = [];
+
+        function cargarCarrito() {
+            try {
+                const data = localStorage.getItem('carrito_luna');
+                if (data) {
+                    carrito = JSON.parse(data);
+                }
+            } catch (e) {
+                carrito = [];
+            }
+            actualizarContador();
+        }
+
+        function guardarCarrito() {
+            try {
+                localStorage.setItem('carrito_luna', JSON.stringify(carrito));
+            } catch (e) {}
+        }
+
+        function agregarAlCarro(nombre, precio) {
+            if (!nombre || typeof nombre !== 'string') {
+                mostrarToast('❌ Error: Producto inválido');
+                return;
+            }
+            if (typeof precio !== 'number' || precio <= 0 || isNaN(precio)) {
+                mostrarToast('❌ Error: Precio inválido');
+                return;
+            }
+
+            const existente = carrito.find(item => item.nombre === nombre);
+            if (existente) {
+                existente.cantidad = (existente.cantidad || 1) + 1;
+            } else {
+                carrito.push({
+                    nombre: nombre,
+                    precio: precio,
+                    cantidad: 1,
+                    id: Date.now()
+                });
+            }
+
+            guardarCarrito();
+            actualizarContador();
+            mostrarToast(`✨ "${nombre}" añadido al carrito`);
+        }
+
+        function actualizarContador() {
+            const totalItems = carrito.reduce((sum, item) => sum + (item.cantidad || 1), 0);
+            const badge = document.getElementById('cart-count');
+            if (badge) {
+                badge.textContent = totalItems;
+            }
+        }
+
+        function abrirCarrito() {
+            const container = document.getElementById('cartItemsContainer');
+            const totalContainer = document.getElementById('cartTotalPrice');
+
+            if (!container) return;
+            container.innerHTML = '';
+
+            if (carrito.length === 0) {
+                container.innerHTML = `
+                    <div class="cart-empty">
+                        <span class="empty-icon">🛍️</span>
+                        <p>Tu carrito está vacío</p>
+                        <p style="font-size:0.9rem; color:#aaa;">Explora nuestra colección</p>
+                    </div>
+                `;
+                if (totalContainer) totalContainer.textContent = '$0.00 MXN';
+            } else {
+                let total = 0;
+                carrito.forEach((producto, index) => {
+                    const cantidad = producto.cantidad || 1;
+                    const subtotal = producto.precio * cantidad;
+                    total += subtotal;
+
+                    const div = document.createElement('div');
+                    div.className = 'cart-item';
+                    div.innerHTML = `
+                        <div class="cart-item-info">
+                            <h4>${producto.nombre}</h4>
+                            <p>$${producto.precio.toLocaleString()} MXN × ${cantidad}</p>
+                            <span class="item-subtotal">Subtotal: $${subtotal.toLocaleString()} MXN</span>
+                        </div>
+                        <button class="btn-remove" onclick="eliminarDelCarrito(${index})" aria-label="Eliminar producto">✕</button>
+                    `;
+                    container.appendChild(div);
+                });
+
+                if (totalContainer) {
+                    totalContainer.textContent = `$${total.toLocaleString()} MXN`;
+                }
+            }
+
+            const modal = document.getElementById('cartModal');
+            if (modal) {
+                modal.style.display = 'flex';
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function cerrarCarrito() {
+            const modal = document.getElementById('cartModal');
+            if (modal) {
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        function cerrarCarritoExterno(event) {
+            if (event.target === event.currentTarget) {
+                cerrarCarrito();
+            }
+        }
+
+        function eliminarDelCarrito(index) {
+            if (index >= 0 && index < carrito.length) {
+                const nombre = carrito[index].nombre;
+                carrito.splice(index, 1);
+                guardarCarrito();
+                actualizarContador();
+                abrirCarrito();
+                mostrarToast(`🗑️ "${nombre}" eliminado`);
+            }
+        }
+
+        function finalizarCompra() {
+            if (carrito.length === 0) {
+                mostrarToast('🛒 Agrega productos antes de finalizar');
+                return;
+            }
+
+            let mensaje = "🌙 *Pedido Luna Mística* 🌙\n\n";
+            let total = 0;
+
+            carrito.forEach(item => {
+                const cant = item.cantidad || 1;
+                const subtotal = item.precio * cant;
+                mensaje += `• ${item.nombre} × ${cant} = $${subtotal.toLocaleString()} MXN\n`;
+                total += subtotal;
+            });
+
+            mensaje += `\n━━━━━━━━━━━━━━━━\n`;
+            mensaje += `💰 *Total: $${total.toLocaleString()} MXN*\n`;
+            mensaje += `📦 Envío: \n\n`;
+            mensaje += `👤 *Nombre:* \n`;
+            mensaje += `📍 *Dirección:* \n`;
+            mensaje += `📱 *Teléfono:* \n`;
+            mensaje += `\n✨ ¡Gracias por tu compra!`;
+
+            const numero = "524871453832";
+            const url = `https://wa.me/${numero}?text=${encodeURIComponent(mensaje)}`;
+            window.open(url, '_blank');
+            cerrarCarrito();
+        }
+
+        // ============================================================
+        // 2. SISTEMA DE NOTIFICACIONES (TOAST)
+        // ============================================================
+        function mostrarToast(mensaje) {
+            const existing = document.querySelectorAll('.toast');
+            existing.forEach(el => el.remove());
+
+            const toast = document.createElement('div');
+            toast.className = 'toast';
+            toast.textContent = mensaje;
+            document.body.appendChild(toast);
+
+            setTimeout(() => {
+                toast.classList.add('hide');
+                setTimeout(() => toast.remove(), 400);
+            }, 3000);
+        }
+
+        // ============================================================
+        // 3. SISTEMA DE PESTAÑAS (VISTAS)
+        // ============================================================
+        function cambiarVista(nombreVista) {
+            const vistas = document.querySelectorAll('.view-section');
+            vistas.forEach(v => v.classList.remove('active-view'));
+
+            const vistaActiva = document.getElementById('vista-' + nombreVista);
+            if (vistaActiva) {
+                vistaActiva.classList.add('active-view');
+            }
+
+            const links = document.querySelectorAll('.nav-links a');
+            links.forEach(l => l.classList.remove('active'));
+
+            const linkActivo = document.getElementById('nav-' + nombreVista);
+            if (linkActivo) {
+                linkActivo.classList.add('active');
+            }
+
+            const navLinks = document.getElementById('navLinks');
+            if (navLinks && navLinks.classList.contains('open')) {
+                navLinks.classList.remove('open');
+            }
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // ============================================================
+        // 4. MENÚ HAMBURGUESA
+        // ============================================================
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            if (navLinks) {
+                navLinks.classList.toggle('open');
+            }
+        }
+
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', function() {
+                const navLinks = document.getElementById('navLinks');
+                if (window.innerWidth <= 768 && navLinks) {
+                    navLinks.classList.remove('open');
+                }
+            });
+        });
+
+        // ============================================================
+        // 5. NEWSLETTER (SUSCRIPCIÓN) - ENVIAR POR WHATSAPP
+        // ============================================================
+        function suscribir() {
+            const input = document.getElementById('emailInput');
+            if (!input) return;
+
+            const email = input.value.trim();
+
+            if (email && email.includes('@') && email.includes('.')) {
+                // Preparar mensaje para WhatsApp
+                const numero = "524871453832";
+                const mensaje = `🌙 *Nueva suscripción Luna Mística* 🌙\n\n📧 *Correo:* ${email}\n\n🎁 *Solicita su cupón del 15% de descuento*`;
+                const url = `https://wa.me/${numero}?text=${encodeURIComponent(mensaje)}`;
+                
+                // Abrir WhatsApp
+                window.open(url, '_blank');
+                
+                // Mostrar notificación de éxito
+                mostrarToast('🎉 ¡Gracias por suscribirte! Te contactaremos por WhatsApp con tu descuento.');
+                input.value = '';
+                input.style.borderColor = '#25d366';
+                setTimeout(() => {
+                    input.style.borderColor = '#ddd';
+                }, 3000);
+            } else {
+                mostrarToast('❌ Ingresa un correo electrónico válido');
+                input.style.borderColor = '#e74c3c';
+                setTimeout(() => {
+                    input.style.borderColor = '#ddd';
+                }, 3000);
+            }
+        }
+
+        // ============================================================
+        // 6. CONTADOR REGRESIVO (OFERTAS)
+        // ============================================================
+        function iniciarCountdown() {
+            let tiempo = 2 * 60 * 60;
+
+            const hoursEl = document.getElementById('hours');
+            const minutesEl = document.getElementById('minutes');
+            const secondsEl = document.getElementById('seconds');
+
+            if (!hoursEl || !minutesEl || !secondsEl) return;
+
+            const interval = setInterval(() => {
+                if (tiempo <= 0) {
+                    clearInterval(interval);
+                    hoursEl.textContent = '00h';
+                    minutesEl.textContent = '00m';
+                    secondsEl.textContent = '00s';
+                    return;
+                }
+
+                const horas = Math.floor(tiempo / 3600);
+                const minutos = Math.floor((tiempo % 3600) / 60);
+                const segundos = tiempo % 60;
+
+                hoursEl.textContent = `${String(horas).padStart(2, '0')}h`;
+                minutesEl.textContent = `${String(minutos).padStart(2, '0')}m`;
+                secondsEl.textContent = `${String(segundos).padStart(2, '0')}s`;
+
+                tiempo--;
+            }, 1000);
+        }
+
+        // ============================================================
+        // 7. INICIALIZACIÓN
+        // ============================================================
+        document.addEventListener('DOMContentLoaded', function() {
+            cargarCarrito();
+            iniciarCountdown();
+            actualizarContador();
+
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') {
+                    cerrarCarrito();
+                }
+            });
+
+            document.addEventListener('click', function(e) {
+                const menu = document.getElementById('navLinks');
+                const toggle = document.querySelector('.menu-toggle');
+                if (menu && toggle && window.innerWidth <= 768) {
+                    if (!menu.contains(e.target) && !toggle.contains(e.target)) {
+                        menu.classList.remove('open');
+                    }
+                }
+            });
+        });
+
+        console.log('🌙 Luna Mística - ¡Listo para brillar! ✨');
+    </script>
+
+<script>
+                window.currentProductNameInteracted = "";
+
+                document.addEventListener('click', function(e) {
+                    let tarjeta = e.target.closest('.product-card');
+                    if (tarjeta) {
+                        let todasLasTarjetas = Array.from(document.querySelectorAll('.product-card'));
+                        let index = todasLasTarjetas.indexOf(tarjeta);
+                        if (index !== -1) {
+                            window.parent.postMessage({ tipo: 'seleccionarProducto', index: index }, '*');
+                        }
+                    }
+
+                    let banner = e.target.closest('.promo-banner');
+                    if (banner) {
+                        let todosLosBanners = Array.from(document.querySelectorAll('.promo-banner'));
+                        let index = todosLosBanners.indexOf(banner);
+                        if (index !== -1) {
+                            window.parent.postMessage({ tipo: 'seleccionarOferta', index: index }, '*');
+                        }
+                    }
+
+                    let btn = e.target.closest('button, .btn-buy, [onclick*="carrito"], [onclick*="agregar"], [onclick*="add"]');
+                    if (btn) {
+                        let tarjetaProd = btn.closest('.product-card');
+                        if (tarjetaProd) {
+                            let h3 = tarjetaProd.querySelector('h3');
+                            let priceDiv = tarjetaProd.querySelector('.price');
+                            if (h3 && priceDiv) {
+                                let nombreVisual = h3.textContent.trim();
+                                let precioTexto = priceDiv.textContent;
+                                let precioNumerico = parseFloat(precioTexto.replace(/[^0-9.]/g, '')) || 0;
+                                
+                                window.currentProductNameInteracted = nombreVisual;
+                                
+                                setTimeout(() => {
+                                    if (typeof carrito !== 'undefined' && Array.isArray(carrito) && carrito.length > 0) {
+                                        let ultimo = carrito[carrito.length - 1];
+                                        ultimo.nombre = nombreVisual;
+                                        ultimo.name = nombreVisual;
+                                        ultimo.precio = precioNumerico;
+                                        ultimo.price = precioNumerico;
+                                        if (typeof actualizarCarrito === 'function') actualizarCarrito();
+                                        if (typeof renderCarrito === 'function') renderCarrito();
+                                    }
+                                }, 50);
+                            }
+                        }
+                    }
+                }, true);
+
+                (function() {
+                    const originalAlert = window.alert;
+                    window.alert = function(msg) {
+                        let mensajeFinal = msg;
+                        if (typeof msg === 'string' && (msg.includes('se añadió') || msg.includes('añadió al carrito') || msg.includes('carrito'))) {
+                            if (window.currentProductNameInteracted) {
+                                mensajeFinal = msg.replace(/["„“«»][^"„“«»]+["„“«»]/, '"' + window.currentProductNameInteracted + '"');
+                            }
+                        }
+                        return originalAlert.call(window, mensajeFinal);
+                    };
+                })();
+            </script><script>
+                window.currentProductNameInteracted = "";
+
+                (function() {
+                    if (typeof window.cambiarVista === 'function' && !window.__cambiarVistaInterceptado) {
+                        window.__cambiarVistaInterceptado = true;
+                        const originalCambiarVista = window.cambiarVista;
+                        window.cambiarVista = function(nombre) {
+                            originalCambiarVista(nombre);
+                            try {
+                                window.parent.postMessage({ tipo: 'vistaActiva', vista: nombre }, '*');
+                            } catch(e) {}
+                        };
+                    }
+                })();
+
+                document.addEventListener('click', function(e) {
+                    let tarjeta = e.target.closest('.product-card');
+                    if (tarjeta) {
+                        let todasLasTarjetas = Array.from(document.querySelectorAll('.product-card'));
+                        let index = todasLasTarjetas.indexOf(tarjeta);
+                        if (index !== -1) {
+                            window.parent.postMessage({ tipo: 'seleccionarProducto', index: index }, '*');
+                        }
+                    }
+
+                    let banner = e.target.closest('.promo-banner');
+                    if (banner) {
+                        let todosLosBanners = Array.from(document.querySelectorAll('.promo-banner'));
+                        let index = todosLosBanners.indexOf(banner);
+                        if (index !== -1) {
+                            window.parent.postMessage({ tipo: 'seleccionarOferta', index: index }, '*');
+                        }
+                    }
+
+                    let btn = e.target.closest('button, .btn-buy, [onclick*="carrito"], [onclick*="agregar"], [onclick*="add"]');
+                    if (btn) {
+                        let tarjetaProd = btn.closest('.product-card');
+                        if (tarjetaProd) {
+                            let h3 = tarjetaProd.querySelector('h3');
+                            let priceDiv = tarjetaProd.querySelector('.price');
+                            if (h3 && priceDiv) {
+                                let nombreVisual = h3.textContent.trim();
+                                let precioTexto = priceDiv.textContent;
+                                let precioNumerico = parseFloat(precioTexto.replace(/[^0-9.]/g, '')) || 0;
+                                
+                                window.currentProductNameInteracted = nombreVisual;
+                                
+                                setTimeout(() => {
+                                    if (typeof carrito !== 'undefined' && Array.isArray(carrito) && carrito.length > 0) {
+                                        let ultimo = carrito[carrito.length - 1];
+                                        ultimo.nombre = nombreVisual;
+                                        ultimo.name = nombreVisual;
+                                        ultimo.precio = precioNumerico;
+                                        ultimo.price = precioNumerico;
+                                        if (typeof actualizarCarrito === 'function') actualizarCarrito();
+                                        if (typeof renderCarrito === 'function') renderCarrito();
+                                    }
+                                }, 50);
+                            }
+                        }
+                    }
+                }, true);
+
+                (function() {
+                    const originalAlert = window.alert;
+                    window.alert = function(msg) {
+                        let mensajeFinal = msg;
+                        if (typeof msg === 'string' && (msg.includes('se añadió') || msg.includes('añadió al carrito') || msg.includes('carrito'))) {
+                            if (window.currentProductNameInteracted) {
+                                mensajeFinal = msg.replace(/["„“«»][^"„“«»]+["„“«»]/, '"' + window.currentProductNameInteracted + '"');
+                            }
+                        }
+                        return originalAlert.call(window, mensajeFinal);
+                    };
+                })();
+            </script></body></html>
